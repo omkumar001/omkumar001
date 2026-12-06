@@ -63,7 +63,7 @@ Full Stack SWE <img src="https://github.com/ABSphreak/ABSphreak/blob/master/gifs
       <!--START_SECTION:waka-->
 
 ```txt
-No activity tracked
+Other   8 mins                █████████████████████████   100.00 %
 ```
 
 <!--END_SECTION:waka-->
