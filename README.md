@@ -63,9 +63,11 @@ Full Stack SWE <img src="https://github.com/ABSphreak/ABSphreak/blob/master/gifs
       <!--START_SECTION:waka-->
 
 ```txt
-JavaScript   0 secs                ███████████▒░░░░░░░░░░░░░   45.86 %
-TypeScript   0 secs                █████████░░░░░░░░░░░░░░░░   35.96 %
-Markdown     0 secs                ████▓░░░░░░░░░░░░░░░░░░░░   18.19 %
+Git Config   10 mins               ███████████████████▒░░░░░   76.69 %
+Java         2 mins                ████▓░░░░░░░░░░░░░░░░░░░░   18.70 %
+Markdown     0 secs                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.43 %
+JavaScript   0 secs                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.38 %
+TypeScript   0 secs                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.08 %
 ```
 
 <!--END_SECTION:waka-->
